@@ -1,0 +1,1 @@
+This page (and related sub-pages) provides information helpful for new students joining ccCAT.
